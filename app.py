@@ -10,8 +10,9 @@ st.set_page_config(
     page_title="SMS Spam Detector",
     page_icon="🛡️",
     layout="centered",
-)
+    }
 
+    
 
 @st.cache_resource
 def load_model(model_path):
