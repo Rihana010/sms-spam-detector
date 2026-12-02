@@ -1,6 +1,6 @@
 from pathlib import Path
 
-import joblib
+import joblib 
 import streamlit as st
 
 MODEL_PATH = Path(__file__).resolve().parent / "model.joblib"
