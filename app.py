@@ -12,7 +12,6 @@ st.set_page_config(
     layout="centered",
     }
 
-    
 
 @st.cache_resource
 def load_model(model_path):
